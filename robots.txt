@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.aureasecretariaremota.com.br/sitemap.xml
